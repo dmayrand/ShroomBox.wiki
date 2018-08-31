@@ -1,14 +1,7 @@
 http://shroombox.local can be use
 
 <table>
-<tr>
-  <td>
-  /areyouashroombox
-  </td>
-  <td>
-  return yes if it is
-  </td>
-</tr>
+
 
 <tr>
   <td>
@@ -34,6 +27,15 @@ http://shroombox.local can be use
   </td>
   <td>
   Landing Page
+  </td>
+</tr>
+
+<tr>
+  <td>
+  /areyouashroombox
+  </td>
+  <td>
+    Use by the ShroomKeeper Box application. return yes.
   </td>
 </tr>
 </table>
